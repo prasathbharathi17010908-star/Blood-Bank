@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="app.js" defer></script>
+</head>
+<body data-page="home">
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><span class="drop"></span>LifeFlow Blood Bank</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <nav id="site-nav" aria-label="Main"><ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="donor-register.html">Become a donor</a></li><li><a href="blood-request.html">Request blood</a></li><li><a href="blood-stock.html">Blood stock</a></li><li><a href="donor-list.html">Donors</a></li><li><a href="login.html">Admin login</a></li></ul></nav>
+  </div>
+</header>
+<div class="hero">
+  <div class="hero-inner">
+    <div>
+      <h1 data-split>One donation can save three lives.</h1>
+      <p class="reveal" style="--d:350ms">Register as a donor, check which blood groups are in stock, or request blood for a patient. Everything in one place.</p>
+      <div class="cta reveal" style="--d:500ms">
+        <a class="btn light" href="donor-register.html">Become a donor</a>
+        <a class="btn outline" href="blood-request.html">Request blood</a>
+      </div>
+    </div>
+    <div class="groups" aria-label="Blood groups"><span class="reveal" style="--d:80ms">A+</span><span class="reveal" style="--d:150ms">A&minus;</span><span class="reveal" style="--d:220ms">B+</span><span class="reveal" style="--d:290ms">B&minus;</span><span class="reveal" style="--d:360ms">O+</span><span class="reveal" style="--d:430ms">O&minus;</span><span class="reveal" style="--d:500ms">AB+</span><span class="reveal" style="--d:570ms">AB&minus;</span></div>
+  </div>
+</div>
+
+<main>
+  <section><div class="cards" id="stats"><div class="stat reveal" style="--d:0ms"><b id="s-donors"><span class="sk sk-num"></span></b><span>Registered donors</span></div><div class="stat reveal" style="--d:90ms"><b id="s-units"><span class="sk sk-num"></span></b><span>Units available today</span></div><div class="stat reveal" style="--d:180ms"><b id="s-fulfilled"><span class="sk sk-num"></span></b><span>Requests fulfilled this month</span></div><div class="stat reveal" style="--d:270ms"><b id="s-hospitals"><span class="sk sk-num"></span></b><span>Hospitals served</span></div></div></section>
+
+  <section>
+    <h2 data-split>How it works</h2>
+    <ol class="roadmap"><li class="rm-item"><span class="rm-node" aria-hidden="true">1</span><div class="rm-card reveal"><strong>Register</strong><small>Donors fill in a short form with blood group and contact details.</small></div></li><li class="rm-item"><span class="rm-node" aria-hidden="true">2</span><div class="rm-card reveal"><strong>Screening</strong><small>Staff check health and haemoglobin before each donation.</small></div></li><li class="rm-item"><span class="rm-node" aria-hidden="true">3</span><div class="rm-card reveal"><strong>Storage</strong><small>Donated units are tested, labelled and added to stock.</small></div></li><li class="rm-item"><span class="rm-node" aria-hidden="true">4</span><div class="rm-card reveal"><strong>Issue</strong><small>Hospitals and families request units; matching stock is issued.</small></div></li></ol>
+  </section>
+
+  <section>
+    <h2 data-split>Who can donate?</h2>
+    <div class="cards"><div class="card reveal" style="--d:0ms"><h3>Age</h3><p>18 to 65 years.</p></div><div class="card reveal" style="--d:100ms"><h3>Weight</h3><p>At least 50 kg.</p></div><div class="card reveal" style="--d:200ms"><h3>Haemoglobin</h3><p>12.5 g/dL or higher.</p></div><div class="card reveal" style="--d:300ms"><h3>Gap between donations</h3><p>At least 3 months for men, 4 months for women.</p></div></div>
+  </section>
+</main>
+<footer>&copy; 2026 LifeFlow Blood Bank &middot; Emergency helpline: 1800-000-0000 &middot; Academic project</footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request blood | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="app.js" defer></script>
+</head>
+<body data-page="blood-request">
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><span class="drop"></span>LifeFlow Blood Bank</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <nav id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="donor-register.html">Become a donor</a></li><li><a href="blood-request.html" class="active" aria-current="page">Request blood</a></li><li><a href="blood-stock.html">Blood stock</a></li><li><a href="donor-list.html">Donors</a></li><li><a href="login.html">Admin login</a></li></ul></nav>
+  </div>
+</header>
+<main>
+  <h1 data-split>Request blood</h1>
+  <p class="sub reveal">Tell us what is needed and how soon. For emergencies, call the helpline in the footer.</p>
+  <form class="form reveal" id="request-form" novalidate>
+    <div class="row">
+      <div class="field"><label for="patient">Patient name</label><input id="patient" name="patient" type="text" maxlength="80" required></div>
+      <div class="field"><label for="age">Patient age</label><input id="age" name="age" type="number" min="0" max="120" inputmode="numeric" required></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="group">Blood group needed</label><select id="group" name="group" required><option value="">Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></div>
+      <div class="field"><label for="units">Units required</label><input id="units" name="units" type="number" min="1" max="10" inputmode="numeric" required></div>
+    </div>
+    <div class="field"><label for="hospital">Hospital name</label><input id="hospital" name="hospital" type="text" maxlength="120" required></div>
+    <div class="row">
+      <div class="field"><label for="contact">Contact person</label><input id="contact" name="contact" type="text" maxlength="80" required></div>
+      <div class="field"><label for="phone">Contact phone</label><input id="phone" name="phone" type="tel" pattern="[0-9]{10}" inputmode="numeric" maxlength="10" required><span class="hint">10 digits</span></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="date">Needed by</label><input id="date" name="date" type="date" required></div>
+      <div class="field"><label for="urgency">Urgency</label>
+        <select id="urgency" name="urgency" required>
+          <option value="WITHIN_24_HOURS">Within 24 hours</option>
+          <option value="WITHIN_3_DAYS">Within 3 days</option>
+          <option value="PLANNED_SURGERY">Planned surgery</option>
+        </select></div>
+    </div>
+    <div class="field"><label for="reason">Reason (optional)</label><textarea id="reason" name="reason" rows="3" maxlength="300"></textarea></div>
+    <button class="btn" type="submit">Send request</button>
+  </form>
+</main>
+<footer>&copy; 2026 LifeFlow Blood Bank &middot; Emergency helpline: 1800-000-0000 &middot; Academic project</footer>
+</body>
+</html>

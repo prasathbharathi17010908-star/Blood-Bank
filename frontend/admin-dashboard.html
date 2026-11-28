@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin dashboard | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="app.js" defer></script>
+</head>
+<body data-page="admin">
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><span class="drop"></span>LifeFlow Blood Bank</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <nav id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="donor-register.html">Become a donor</a></li><li><a href="blood-request.html">Request blood</a></li><li><a href="blood-stock.html">Blood stock</a></li><li><a href="donor-list.html">Donors</a></li><li><a href="login.html" class="active" aria-current="page">Admin login</a></li></ul></nav>
+  </div>
+</header>
+<main>
+  <h1>Admin dashboard</h1>
+  <p class="sub">Welcome, Admin. Manage requests, stock and donors here. <a href="login.html" id="logout">Log out</a></p>
+
+  <section><div class="cards"><div class="stat"><b id="a-totalDonors"><span class="sk sk-num"></span></b><span>Total donors</span></div><div class="stat"><b id="a-unitsInStock"><span class="sk sk-num"></span></b><span>Units in stock</span></div><div class="stat"><b id="a-pendingRequests"><span class="sk sk-num"></span></b><span>Pending requests</span></div><div class="stat"><b id="a-lowGroups"><span class="sk sk-num"></span></b><span>Blood groups running low</span></div><div class="stat"><b id="a-pendingDonors"><span class="sk sk-num"></span></b><span>Donors awaiting screening</span></div></div></section>
+
+  <section>
+    <h2>Pending blood requests</h2>
+    <div class="table-wrap"><table class="stack">
+      <thead><tr><th>ID</th><th>Patient</th><th>Group</th><th>Units</th><th>Hospital</th><th>Urgency</th><th>Action</th></tr></thead>
+      <tbody id="req-rows" data-skel="3"><tr aria-hidden="true"><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Donors awaiting screening</h2>
+    <div class="table-wrap"><table class="stack">
+      <thead><tr><th>ID</th><th>Name</th><th>Group</th><th>City / phone</th><th>Action</th></tr></thead>
+      <tbody id="donor-rows" data-skel="3"><tr aria-hidden="true"><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Blood stock</h2>
+    <div class="table-wrap" style="margin-bottom:18px"><table class="stack">
+      <thead><tr><th>Blood group</th><th>Units</th><th>Level</th><th>Status</th><th>Nearest expiry</th></tr></thead>
+      <tbody id="stock-rows" data-skel="8"><tr aria-hidden="true"><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td></tr></tbody>
+    </table></div>
+    <form class="form" id="stock-form">
+      <h2 style="font-size:1.1rem">Update stock</h2>
+      <div class="row">
+        <div class="field"><label for="sg">Blood group</label><select id="sg" name="group" required><option value="">Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></div>
+        <div class="field"><label for="su">Units available</label><input id="su" name="units" type="number" min="0" max="100000" inputmode="numeric" required></div>
+      </div>
+      <div class="field"><label for="se">Nearest expiry (optional)</label><input id="se" name="expiry" type="date"></div>
+      <button class="btn" type="submit">Save stock</button>
+    </form>
+  </section>
+</main>
+<footer>&copy; 2026 LifeFlow Blood Bank &middot; Emergency helpline: 1800-000-0000 &middot; Academic project</footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blood stock | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="app.js" defer></script>
+</head>
+<body data-page="stock">
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><span class="drop"></span>LifeFlow Blood Bank</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <nav id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="donor-register.html">Become a donor</a></li><li><a href="blood-request.html">Request blood</a></li><li><a href="blood-stock.html" class="active" aria-current="page">Blood stock</a></li><li><a href="donor-list.html">Donors</a></li><li><a href="login.html">Admin login</a></li></ul></nav>
+  </div>
+</header>
+<main>
+  <h1 data-split>Blood stock</h1>
+  <p class="sub reveal">Units currently available in the blood bank. Whole blood keeps for up to 35 days.</p>
+  <div class="table-wrap reveal">
+    <table class="stack">
+      <thead><tr><th>Blood group</th><th>Units</th><th>Level</th><th>Status</th><th>Nearest expiry</th></tr></thead>
+      <tbody id="rows" data-skel="8"><tr aria-hidden="true"><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:50%"></span></td><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:60%"></span></td><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:45%"></span></td><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td></tr><tr aria-hidden="true"><td><span class="sk" style="width:70%"></span></td><td><span class="sk" style="width:55%"></span></td><td><span class="sk" style="width:40%"></span></td><td><span class="sk" style="width:65%"></span></td><td><span class="sk" style="width:50%"></span></td></tr></tbody>
+    </table>
+  </div>
+  <p class="hint" style="margin-top:12px">Low means fewer than 20 units. Limited means fewer than 50.</p>
+</main>
+<footer>&copy; 2026 LifeFlow Blood Bank &middot; Emergency helpline: 1800-000-0000 &middot; Academic project</footer>
+</body>
+</html>

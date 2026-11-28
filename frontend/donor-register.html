@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Become a donor | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="app.js" defer></script>
+</head>
+<body data-page="donor-register">
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><span class="drop"></span>LifeFlow Blood Bank</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <nav id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="donor-register.html" class="active" aria-current="page">Become a donor</a></li><li><a href="blood-request.html">Request blood</a></li><li><a href="blood-stock.html">Blood stock</a></li><li><a href="donor-list.html">Donors</a></li><li><a href="login.html">Admin login</a></li></ul></nav>
+  </div>
+</header>
+<main>
+  <h1 data-split>Become a donor</h1>
+  <p class="sub reveal">Fill in your details. Our staff will call you to schedule a screening and donation slot.</p>
+  <form class="form reveal" id="donor-form" novalidate>
+    <div class="row">
+      <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" maxlength="80" autocomplete="name" required></div>
+      <div class="field"><label for="dob">Date of birth</label><input id="dob" name="dob" type="date" required><span class="hint">Donors must be 18 to 65.</span></div>
+    </div>
+    <fieldset>
+      <legend>Gender</legend>
+      <div class="choices">
+        <label><input type="radio" name="gender" value="male" required> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+      </div>
+    </fieldset>
+    <div class="row">
+      <div class="field"><label for="group">Blood group</label><select id="group" name="group" required><option value="">Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></div>
+      <div class="field"><label for="weight">Weight (kg)</label><input id="weight" name="weight" type="number" min="50" max="200" inputmode="numeric" required></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" pattern="[0-9]{10}" inputmode="numeric" maxlength="10" autocomplete="tel" required><span class="hint">10 digits</span></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+    </div>
+    <div class="field"><label for="city">City</label><input id="city" name="city" type="text" maxlength="80" autocomplete="address-level2" required></div>
+    <div class="field"><label for="address">Address</label><textarea id="address" name="address" rows="3" maxlength="300"></textarea></div>
+    <fieldset>
+      <legend>Have you donated blood in the last 3 months?</legend>
+      <div class="choices">
+        <label><input type="radio" name="recent" value="no" required> No</label>
+        <label><input type="radio" name="recent" value="yes"> Yes</label>
+      </div>
+    </fieldset>
+    <div class="field" id="lastWrap" hidden><label for="lastDonated">Date of last donation</label><input id="lastDonated" name="lastDonated" type="date"></div>
+    <div class="field"><label><input type="checkbox" name="confirm" required> I confirm the information above is correct.</label></div>
+    <button class="btn" type="submit">Register as donor</button>
+  </form>
+</main>
+<footer>&copy; 2026 LifeFlow Blood Bank &middot; Emergency helpline: 1800-000-0000 &middot; Academic project</footer>
+</body>
+</html>
